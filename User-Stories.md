@@ -5,15 +5,14 @@
 ---
 1. As a student, I need to know where to find reasonable textbooks.
 
-   Acceptance Test: Given it is a web store, I need to browse for textbooks I need
-
-   Task:
-   * Design a web store
-
-2. As a student,after browsing for textbooks, I need to know how to contact the person selling the book.
-
-   Acceptance Test: Given it is a web store,registering is the next best thing.
+   Acceptance Test: Given it is a web store, registering is the next best thing.
 
    Task:
    * Create login/registration page
+
+2. As a student,after browsing for textbooks, I need to know how to contact the person selling the book.
+
+   Acceptance Test: Given that you register, a database is needed to track everyone registering.
+
+   Task:
    * Create a database
