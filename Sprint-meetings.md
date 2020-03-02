@@ -18,4 +18,4 @@ we discussed with our client how the web store is supposed to look like i.e. exa
 Our whatsApp conversations will be in a folder
 
 
-![chasers](https://i.imgur.com/gEkVitO.jpg)
+<img src="https://i.imgur.com/gEkVitO.jpg" height="800">
