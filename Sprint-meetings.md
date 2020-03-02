@@ -18,4 +18,8 @@ we discussed with our client how the web store is supposed to look like i.e. exa
 Our whatsApp conversations will be in a folder
 
 
-<img src="https://i.imgur.com/gEkVitO.jpg" width="800" height="800" />
+<img src="https://i.imgur.com/gEkVitO.jpg" width="800" height="600" />
+
+### **Backlog refinement meeting**
+
+for the backlog please refer to taiga
