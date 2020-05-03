@@ -26,3 +26,6 @@ for the backlog please refer to taiga
 
 
 # Sprint 2
+---
+
+### **Sprint Planning Meeting**
