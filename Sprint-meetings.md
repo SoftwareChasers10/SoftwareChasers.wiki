@@ -26,6 +26,24 @@ for the backlog please refer to taiga
 
 
 # Sprint 2
----
+***
 
-### **Sprint Planning Meeting**
+## **Sprint Planning Meeting**
+
+### Proof of meeting
+
+### //Add email picture
+
+
+## **Daily Scrum Meeting**
+
+Refer to WhatsApp conversations.
+
+## **Backlog Refinement Meeting**
+
+Refer to Taiga task
+
+## **Retrospective Meeting**
+
+The team decided to use WhatsApp for communications if someone has a problem since we can't have a face to face meetings.
+This sprint was a little harder than the previous one since we are far from each other and others don't have quality network to communicate, code and also to push on github.
