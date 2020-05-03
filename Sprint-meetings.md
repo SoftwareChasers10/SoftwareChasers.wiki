@@ -23,3 +23,6 @@ Our whatsApp conversations will be in a folder
 ### **Backlog refinement meeting**
 
 for the backlog please refer to taiga
+
+
+# Sprint 2
