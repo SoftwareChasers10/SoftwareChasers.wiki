@@ -32,7 +32,7 @@ for the backlog please refer to taiga
 
 ### Proof of meeting
 
-![](Screenshot_20200503-181237.jpg)
+//Add email picture
 
 
 ## **Daily Scrum Meeting**
