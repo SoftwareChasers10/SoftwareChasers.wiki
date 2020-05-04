@@ -32,8 +32,7 @@ for the backlog please refer to taiga
 
 ### Proof of meeting
 
-//Add email picture
-![]
+<img src="https://i.imgur.com/IG06jik.jpg" width="500" height="600" />
 
 ## **Daily Scrum Meeting**
 
