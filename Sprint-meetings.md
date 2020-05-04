@@ -38,6 +38,8 @@ for the backlog please refer to taiga
 
 Refer to WhatsApp conversations.
 
+<img src="https://i.imgur.com/K1icqYC.jpg" width="800" height="600" />
+
 ## **Backlog Refinement Meeting**
 
 Refer to Taiga task
