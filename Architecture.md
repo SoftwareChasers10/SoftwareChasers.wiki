@@ -1,6 +1,6 @@
 # *Architecture for MarketPlaceForTextbook Website*
 
-**Sprint 1**
+## **Sprint 1**
 
 
 
@@ -16,7 +16,7 @@
 ![](https://i.imgur.com/fqi7XUa.jpg)
 
 
-**Sprint 2**
+## **Sprint 2**
 
 ![](https://i.imgur.com/Clpm2Qq.jpg)
 
