@@ -17,7 +17,7 @@
    Task:
    * Create a database 
 
-## ** Sprint 2**
+## **Sprint 2**
 ---
 1. As a student, when I open a website, I need to find an eye catching name.
 
@@ -41,3 +41,4 @@
    Task:
    * Upload books into the database 
    
+## **Sprint 3**
