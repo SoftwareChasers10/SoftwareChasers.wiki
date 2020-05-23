@@ -53,6 +53,20 @@ This sprint was a little harder than the previous one since we are far from each
 
 # Sprint 3
 
-## Sprint planning
+## **Sprint planning**
+
+## **Daily Scrum Meeting**
+
+* Refer to WhatsApp conversations.
+
+## **Backlog Refinement Meeting**
+
+* Refer to Taiga task board.
+
+## **Retrospective Meeting**
+
+* Fix coverage and unit testing
+* Finish up the Architecture
+* Make sure taiga is working perfect
 
 
