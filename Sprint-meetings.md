@@ -48,10 +48,10 @@ Refer to Taiga task
 
 The team decided to use WhatsApp for communications if someone has a problem since we can't have a face to face meetings.
 This sprint was a little harder than the previous one since we are far from each other and others don't have quality network to communicate, code and also to push on github.
+***
 
 
 # Sprint 3
-***
 
 ## Sprint planning
 
