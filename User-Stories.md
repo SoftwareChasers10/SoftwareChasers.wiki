@@ -2,7 +2,7 @@
 
 ---
 ## **Sprint 1**
----
+
 1. As a student, I need to know where to find reasonable textbooks. (9 points)
 
    Acceptance Test: Given it is a web store, registering is the next best thing.
@@ -16,9 +16,10 @@
 
    Task:
    * Create a database 
+***
 
 ## **Sprint 2**
----
+
 1. As a student, when I open a website, I need to find an eye catching name.
 
    Acceptance Test: Coming up with a name for the website is a total must
@@ -39,6 +40,8 @@
    Acceptance Test: Given that you might show interest in the books, books need to be uploaded into the database.
 
    Task:
-   * Upload books into the database 
+   * Upload books into the database
+***
+ 
    
 ## **Sprint 3**
