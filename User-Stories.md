@@ -45,3 +45,25 @@
  
    
 ## **Sprint 3**
+
+1. As a buyer, I should be able to go to search box and search for a book by it's title, author or ISBN.
+
+  Acceptance Test: Given I am the buyer and I want to search for book by title, author or ISBN when I search for that book 
+                   it's there on database then book should appear.
+                 : Given I am the buyer when I search for the book which is not on the database then blank page should be  
+                   the results.
+
+  Tasks:
+  * Search functionality
+  * server functionality
+  * display book page
+  * create test case for books
+
+2. As a seller, I should be able to sell a book when I click on sell button.
+
+   Acceptance Test: Given I am the seller and I sign-in or sign-up when I click on sell and add book then my book should 
+                    appear on database and website home page.
+                  : Given I am the seller but I didn't sign-in or sign-up when I click on sell to sell book then website
+                    should take to sign-in page.
+   Tasks:
+   
