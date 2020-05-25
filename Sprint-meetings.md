@@ -55,6 +55,8 @@ This sprint was a little harder than the previous one since we are far from each
 
 ## **Sprint planning**
 
+<img src="https://i.imgur.com/Um4pG91.jpg" width="500" height="600" />
+
 ## **Daily Scrum Meeting**
 
 * Refer to WhatsApp conversations.
