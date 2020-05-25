@@ -69,4 +69,7 @@
        should take to sign-in page.
 
    Tasks:
-   
+    * check server functionality
+    * Display on website page
+    * database functionality
+    * permission to upload book 
