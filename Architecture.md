@@ -5,13 +5,11 @@ The below diagram is a high level description of our architecture. It involves t
 
 ![Untitled Diagram (6)](https://user-images.githubusercontent.com/30724296/84507108-9c0cbc00-acc0-11ea-9642-69ee442a4e5f.png)
 
-
+### Description of viewpoints:
 
 
 ![](https://i.imgur.com/fqi7XUa.jpg)
 
-
-## **Sprint 2**
 
 ![](https://i.imgur.com/Clpm2Qq.jpg)
 
@@ -29,7 +27,6 @@ The below diagram is a high level description of our architecture. It involves t
 
 ![](https://i.imgur.com/5PNl5Kh.jpg)
 
-## **Sprint 3**
 
 ![](https://i.imgur.com/iwaPMIb.jpg)
 
