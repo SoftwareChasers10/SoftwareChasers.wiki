@@ -1,14 +1,9 @@
-# *Architecture for MarketPlaceForTextbook Website*
+# Architecture for MarketPlaceForTextbook Website
 
-## **Sprint 1**
+### Description of high level sections:
+The below diagram is a high level description of our architecture. It involves the seller and buyer who triggers the event, interaction with the website.
 
-
-
-![](https://i.imgur.com/ytwbmLQ.jpg)
-
-
-
-
+![](![Untitled Diagram (6)](https://user-images.githubusercontent.com/30724296/84507108-9c0cbc00-acc0-11ea-9642-69ee442a4e5f.png))
 
 
 
