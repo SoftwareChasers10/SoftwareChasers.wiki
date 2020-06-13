@@ -21,7 +21,7 @@ The Deployment diagram below consists of three devices the Web server which hous
 
 #### Development view:
 
-
+The component diagram below illustrate the system components. The system has 2 components. The web browser check the books up for sale on book database through an interface.
 
 ![](https://i.imgur.com/QUAY0Ga.jpg)
 
