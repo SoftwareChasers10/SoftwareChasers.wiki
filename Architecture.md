@@ -25,7 +25,7 @@ The component diagram below illustrate the system components. The system has 2 c
 
 ![](https://i.imgur.com/QUAY0Ga.jpg)
 
-
+#### Process view:
 
 
 ![](https://i.imgur.com/3xOSs8h.jpg)
