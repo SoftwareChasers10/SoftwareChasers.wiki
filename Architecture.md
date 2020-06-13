@@ -7,6 +7,8 @@ The below diagram is a high level description of our architecture. It involves t
 
 ### Description of viewpoints:
 
+#### Scenario:
+
 Below is a use case diagram of the website from the actors perspective.
 
 ![](https://i.imgur.com/fqi7XUa.jpg)
