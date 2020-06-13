@@ -13,7 +13,9 @@ Below is a use case diagram of the website from the actors perspective.
 
 ![](https://i.imgur.com/fqi7XUa.jpg)
 
+####Physical view:
 
+The Deployment diagram below consists of three devices
 ![](https://i.imgur.com/Clpm2Qq.jpg)
 
 
