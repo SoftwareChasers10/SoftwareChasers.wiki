@@ -17,6 +17,9 @@ Below is a use case diagram of the website from the actors perspective.
 
 The Deployment diagram below consists of three devices the Web server which houses the website, User client which houses the Browser, and Database server which houses the Book database.
 
+#### Development view:
+
+
 ![](https://i.imgur.com/Clpm2Qq.jpg)
 
 
