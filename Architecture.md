@@ -27,15 +27,17 @@ The component diagram below illustrate the system components. The system has 2 c
 
 #### Process view:
 
-Here we see the process of adding a book moving through to the database.
+The activity diagrams below shows the features that we have been added.
+
+1. Here we see the process of adding a book moving through to the database.
 
 ![](https://i.imgur.com/3xOSs8h.jpg)
 
-Here we see the process of adding a book through to the buyer and the interaction between buyer and seller.
+2. Here we see the process of adding a book through to the buyer and the interaction between buyer and seller.
 
 ![](https://i.imgur.com/XFLYoz6.jpg)
 
-
+3. 
 ![](https://i.imgur.com/5PNl5Kh.jpg)
 
 
