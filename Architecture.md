@@ -41,7 +41,7 @@ The activity diagrams below shows the features that we have been added.
 
 ![](https://i.imgur.com/5PNl5Kh.jpg)
 
-
+#### Logical view:
 ![](https://i.imgur.com/iwaPMIb.jpg)
 
 ![](https://i.imgur.com/lLy2z3N.jpg)
