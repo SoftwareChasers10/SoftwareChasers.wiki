@@ -37,13 +37,15 @@ The activity diagrams below shows the features that we have been added.
 
 ![](https://i.imgur.com/XFLYoz6.jpg)
 
-3. The sequence diagram below shows how books are updated to the webiste.
+3. The sequence diagram below shows how books are updated to the website.
 
 ![](https://i.imgur.com/5PNl5Kh.jpg)
 
 #### Logical view:
 
 ![](https://i.imgur.com/iwaPMIb.jpg)
+
+2. The state diagram below shows the states of buying a book.
 
 ![](https://i.imgur.com/lLy2z3N.jpg)
 
