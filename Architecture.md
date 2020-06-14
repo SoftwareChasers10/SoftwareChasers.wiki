@@ -37,7 +37,8 @@ The activity diagrams below shows the features that we have been added.
 
 ![](https://i.imgur.com/XFLYoz6.jpg)
 
-3. 
+3. The sequence diagram below shows how books are updated to the webiste.
+
 ![](https://i.imgur.com/5PNl5Kh.jpg)
 
 
