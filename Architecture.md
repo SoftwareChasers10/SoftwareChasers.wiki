@@ -27,10 +27,11 @@ The component diagram below illustrate the system components. The system has 2 c
 
 #### Process view:
 
+Here we see the process of adding a book moving thought to the database.
 
 ![](https://i.imgur.com/3xOSs8h.jpg)
 
-
+![](https://i.imgur.com/XFLYoz6.jpg)
 
 
 ![](https://i.imgur.com/5PNl5Kh.jpg)
