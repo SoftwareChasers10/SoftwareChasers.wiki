@@ -43,6 +43,7 @@ The activity diagrams below shows the features that we have been added.
 
 #### Logical view:
 
+The diagram below is Entity relationship diagram to help describe the logical view of our system. It shows a break down of different classes. 
 ![](https://i.imgur.com/iwaPMIb.jpg)
 
 2. The state diagram below shows the states of buying a book.
