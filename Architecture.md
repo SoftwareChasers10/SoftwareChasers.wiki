@@ -51,6 +51,7 @@ The diagram below is Entity relationship diagram to help describe the logical vi
 
 ![](https://i.imgur.com/lLy2z3N.jpg)
 
+#### Storyboard of how our website work and it help us in the development part.
 
 ![IMG-20200615-WA0012](https://user-images.githubusercontent.com/30724296/84648303-2180ae00-af05-11ea-970c-1e44958cda6f.jpg)
 
